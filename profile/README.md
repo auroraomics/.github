@@ -2,6 +2,13 @@
 
 **Building the virtual molecular layer for tissue biology.**
 
+<p>
+  <img src="melanoma-tissue.webp" width="49%" alt="An H&E section at low magnification: a melanoma metastasis in a lymph node.">
+  <img src="melanoma-ms4a1-without.webp" width="49%" alt="MS4A1 predicted across the retained tissue tiles of the same region, brighter where the predicted value is higher.">
+</p>
+
+<sub>An open-access slide of a melanoma metastasis in a lymph node, and <code>MS4A1</code> predicted across the same region. <a href="https://docs.auroraomics.org/examples/whole-slide/">Explore the example</a>.</sub>
+
 Aurora predicts spatial gene expression from routine H&E images, helping
 researchers explore molecular patterns across samples, cohorts and disease.
 
